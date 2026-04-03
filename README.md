@@ -1,5 +1,8 @@
 # 🗡️ Kali + OpenClaw Portable Pentest USB
 
+UNDER CONSTRUCTION!
+
+
 > **Boot anywhere. Pentest everything. Leave no trace.**
 
 A bootable USB drive combining **Kali Linux Live** with **OpenClaw automation** for portable, automated penetration testing.
