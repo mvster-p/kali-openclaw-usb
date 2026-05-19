@@ -23,7 +23,7 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 # Configuration
-KALI_ISO_URL="https://http.kali.org/kali-2025.1/kali-linux-2025.1-live-amd64.iso"
+KALI_ISO_URL="https://old.kali.org/base-images/kali-2025.1c/kali-linux-2025.1c-live-amd64.iso"
 KALI_ISO_SHA256="CHECK_ON_KALI_SITE"
 OPENCLAW_INSTALL_URL="https://openclaw.ai/install.sh"
 
